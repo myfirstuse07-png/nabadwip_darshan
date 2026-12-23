@@ -1,0 +1,25 @@
+project_id = "nabadwip_darshan"
+[api]
+schemas = ["public"]
+max_rows = 100
+[db]
+major_version = 17
+[db.seed]
+enabled = false
+[auth]
+# Placeholders: set real values here or in the Dashboard.
+# site_url = "https://YOUR_DOMAIN"
+# additional_redirect_urls = ["https://YOUR_DOMAIN/**"]
+# Do NOT set enable_signup = false here: new Google users could not sign up.
+enable_anonymous_sign_ins = false
+[auth.external.google]
+# LOCAL development only; keep the nonce check on in the hosted project.
+skip_nonce_check = true
+enabled = true
+client_id = "env(SUPABASE_AUTH_GOOGLE_CLIENT_ID)"
+secret = "env(SUPABASE_AUTH_GOOGLE_SECRET)"
+[auth.email]
+# Google-only app: this turns off the whole email provider.
+enable_signup = false
+[functions.delete-account]
+verify_jwt = true

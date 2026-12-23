@@ -1,0 +1,7 @@
+{
+  "SUPABASE_URL": "https://YOUR_PROJECT_REF.supabase.co",
+  "SUPABASE_PUBLISHABLE_KEY": "sb_publishable_REPLACE_ME",
+  "GOOGLE_WEB_CLIENT_ID": "REPLACE_ME.apps.googleusercontent.com",
+  "PRIVACY_URL": "",
+  "TERMS_URL": ""
+}
